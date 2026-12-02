@@ -44,8 +44,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:13px;marg
     <h1 id="signin-title">考勤登录</h1>
     <form id="signin-form" aria-labelledby="signin-title">
       <label for="backend">考勤服务器</label>
-      <input id="backend" type="url" value="http://127.0.0.1:18765" required>
-      <p id="backend-help" class="hint">使用 SSH 转发时保留默认地址。也可以填写已配置的 HTTPS 后端地址。</p>
+      <input id="backend" type="url" value="https://6071e7a2.r6.cpolar.cn" aria-describedby="backend-help" required>
+      <p id="backend-help" class="hint">若连接失败，请到 cpolar 后台的「状态」查看 attendance-301 的最新 HTTPS 地址。</p>
       <label for="secret">考勤密码</label>
       <input id="secret" type="password" autocomplete="current-password" required>
       <button id="sign-in-button" type="submit">登录</button>
@@ -594,7 +594,7 @@ el('signin-form').addEventListener('submit', async event => {
   } catch (failure) {
     loginHeader = '';
     error.textContent = failure instanceof TypeError
-      ? '无法连接考勤后端。请检查 SSH 转发或 HTTPS 地址，并允许浏览器访问本机网络。'
+      ? '无法连接考勤后端。请确认上面的 HTTPS 地址仍在 cpolar 后台显示为在线。'
       : failure.message;
   } finally {
     submit.disabled = false;
