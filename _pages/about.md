@@ -19,7 +19,7 @@ Hi, I am a third year Ph.D. student at Data Intelligence Group (DIG), School of 
 - **[04/2025]** One paper accepted to **IJCAI 2025**.
 - **[09/2024]** Joined DIG as a first-year Ph.D. student.
 
-## Publications
+## Selected Publications
 <p class="contribution-note">* Equal contribution · † Corresponding author</p>
 
 <!-- TGuide -->
