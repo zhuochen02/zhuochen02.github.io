@@ -36,7 +36,7 @@ Bin Zou,
 [Wen Li](https://wenli-vision.github.io/)<sup>†</sup>
 </p>
 
-<div class="paper-venue"><strong>Preprint</strong></div>
+<div class="paper-venue">International Conference on Learning Representations (<strong>ICLR</strong>), 2027</div>
 
 [arXiv](http://arxiv.org/abs/2610.14657)
 [Project](/tguide/)
@@ -71,3 +71,6 @@ Runze Xu,
 ## Education
 - *2024.09 - Present*, Ph.D. at Data Intelligence Group, SCSE, UESTC
 - *2020.09 - 2024.06*, B.Sc. in SCSE, UESTC
+
+## Academic Service
+- Conference Reviewer: ICLR 2027, CVPR 2027
